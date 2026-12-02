@@ -1,0 +1,16 @@
+diff --git a/fabric/build.gradle b/fabric/build.gradle
+--- a/fabric/build.gradle
++++ b/fabric/build.gradle
+@@ -60,6 +60,12 @@
+ }
+ 
+ shadowJar {
++	// FCL-v1: keep the Fabric launcher in control of GLFW window creation.
++	// Do not change the shared common resource or the Forge build.
++	filesMatching("mtrsteamloco.mixins.json") {
++		filter { String line -> line.trim() == '"GLFWMixin",' ? null : line }
++	}
++
+ 	exclude "*.bmp"
+ 
+ 	if (rootProject.ext.assetExcludeFont) {

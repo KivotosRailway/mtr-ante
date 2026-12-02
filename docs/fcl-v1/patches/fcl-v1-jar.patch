@@ -1,0 +1,10 @@
+--- a/fabric-mtrsteamloco.mixins.json
++++ b/fabric-mtrsteamloco.mixins.json
+@@ -25,7 +25,6 @@
+     "TrainClientAccessor",
+     "TrainClientMixin",
+     "TrainClientRegistryMixin",
+-    "GLFWMixin",
+     "DynamicImageAccessor"
+   ],
+   "injectors": {
